@@ -1,0 +1,162 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6fb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #202b3c;
+}
+
+.main-nav {
+    background: #17243b;
+    padding: 15px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.hero {
+    background: linear-gradient(120deg, #17243b, #354d70);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(20,35,60,0.16);
+}
+
+.hero p {
+    color: #dbe4f0;
+}
+
+.menu-card {
+    height: 100%;
+    background: white;
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.25s ease;
+    border: 1px solid #edf0f5;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.menu-icon {
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+.menu-card h5 {
+    font-weight: 700;
+}
+
+.menu-card p {
+    min-height: 48px;
+    color: #778196;
+}
+
+.form-card {
+    max-width: 650px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.09);
+}
+
+.form-heading {
+    background: #244d83;
+    color: white;
+    padding: 25px;
+}
+
+.update-heading {
+    background: #a87517;
+}
+
+.form-heading h3 {
+    font-weight: 700;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: 0 0 0 3px rgba(35,95,170,0.12);
+}
+
+.total-box {
+    background: #eef8f1;
+    border: 1px solid #d6ebdd;
+    padding: 17px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.total-box strong {
+    font-size: 25px;
+    color: #198754;
+}
+
+.total-box small {
+    color: #68766d;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #315f9a;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.stat-card span {
+    color: #7b8493;
+    font-size: 14px;
+}
+
+.stat-card h3 {
+    margin-top: 9px;
+    font-weight: 700;
+}
+
+.table th {
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.table td {
+    white-space: nowrap;
+}
+
+.card {
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 30px !important;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
