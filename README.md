@@ -45,3 +45,13 @@ java -jar target/theatre-booking-system-1.0.0.jar
 ```
 
 Open `http://localhost:8080` in your browser.
+## Project Screenshots
+
+### Homepage
+![Homepage](images/Screenshot%202026-11-28%20155826.png)
+
+### Booking Page
+![Booking Page](images/Screenshot%202026-11-28%20155931.png)
+
+### Confirmation Page
+![Confirmation](images/Screenshot%202026-11-28%20160048.png)
